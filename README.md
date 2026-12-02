@@ -1,7 +1,7 @@
 <h1 align="center">🏋️ Gym Club — Training tracker PWA and trainer panel</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Pilot_with_real_users-58A6FF?style=for-the-badge" alt="Pilot"/>
+  <img src="https://img.shields.io/badge/Status-Functional-2EA043?style=for-the-badge" alt="Functional"/>
   <img src="https://img.shields.io/badge/Role-Solo_developer-30363D?style=for-the-badge" alt="Solo developer"/>
   <img src="https://img.shields.io/badge/Type-Internship_project-8957E5?style=for-the-badge" alt="Internship project"/>
 </p>
@@ -21,8 +21,8 @@
 project: Gym management platform for a sports club in Mendoza, Argentina (member routines + trainer/admin panel)
 author: Agustín Alanís (github.com/agustinalanis)
 role: Sole developer — product spec, architecture, frontend, backend, database, CI, deployment
-timeline: 2026-10-28 to 2026-12-01 (206 commits, 25 one-week sprints, 35 pull requests)
-status: Pilot with real gym staff and members; not a public launch
+timeline: 2026-10-28 to 2026-12-01 (206 commits, 25 short sprints, 35 pull requests)
+status: Functional; tried out with real gym staff and members
 code_visibility: Private (client project); this repo is a technical case study
 
 stack:
@@ -62,7 +62,7 @@ skills_demonstrated: full-stack TypeScript, relational modeling, concurrency-saf
 
 ## 📌 Overview
 
-A sports club's gym needed to manage member routines and workout tracking. I built the platform **end-to-end as the sole developer** during an internship, working in one-week sprints from a product spec.
+A sports club's gym needed to manage member routines and workout tracking. I built the platform **end-to-end as the sole developer** during an internship, working in short sprints from a product spec.
 
 - **Members (PWA, mobile first):** see today's suggested workout, log weight and reps per set, see the weight used last time, track progress with charts and an attendance calendar, and fix their own entries for 7 days
 - **Trainers and admins (panel):** search members (accent-insensitive), assign plans to one or many members, correct sessions, build plans with a week/day/muscle-group editor, manage the exercise library, invite staff and review an audit log
@@ -210,7 +210,7 @@ erDiagram
 - **Every non-trivial rule has an edge case and an error case**; only external boundaries (database, network, clock) are mocked
 - **CI** (GitHub Actions): format check, type-checked lint, typecheck, tests, build, and `prisma migrate deploy` against an empty Postgres 17
 - **Conventional commits** enforced by commitlint; Prettier + ESLint on staged files via husky
-- **Process:** 25 one-week sprints, each with a written plan, a demo scenario and one pull request, tracked against a product spec
+- **Process:** 25 short sprints, each with a written plan, a demo scenario and one pull request, tracked against a product spec
 - **Deployment:** systemd + nginx on a Linux VM. A pull-based nightly deploy script and timer are written and versioned; the nightly timer is pending activation
 - **PWA:** installable on Android, with install instructions for iOS; verified on iPhone and desktop Chrome, not yet on Android hardware
 
