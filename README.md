@@ -1,7 +1,8 @@
 <h1 align="center">🏋️ Gym Club — Training tracker PWA and trainer panel</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Functional-2EA043?style=for-the-badge" alt="Functional"/>
+  <a href="https://agusdev-portfolio.vercel.app/proyectos/gym-training-platform"><img src="https://img.shields.io/badge/Portfolio-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <img src="https://img.shields.io/badge/Status-In_production-58A6FF?style=for-the-badge" alt="In production"/>
   <img src="https://img.shields.io/badge/Role-Solo_developer-30363D?style=for-the-badge" alt="Solo developer"/>
   <img src="https://img.shields.io/badge/Type-Internship_project-8957E5?style=for-the-badge" alt="Internship project"/>
 </p>
@@ -22,7 +23,8 @@ project: Gym management platform for a sports club in Mendoza, Argentina (member
 author: Agustín Alanís (github.com/agustinalanis)
 role: Sole developer — product spec, architecture, frontend, backend, database, CI, deployment
 timeline: 2026-10-28 to 2026-12-01 (206 commits, 25 short sprints, 35 pull requests)
-status: Functional; tried out with real gym staff and members
+status: In production, used by the gym's staff and members
+portfolio: https://agusdev-portfolio.vercel.app/proyectos/gym-training-platform
 code_visibility: Private (client project); this repo is a technical case study
 
 stack:
